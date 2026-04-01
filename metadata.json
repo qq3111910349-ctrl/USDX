@@ -1,0 +1,8 @@
+{
+  "name": "USDX",
+  "symbol": "USDX",
+  "description": "USDX ON SOLANA",
+  "image": "https://raw.githubusercontent.com/qq3111910349-ctrl/USDX/refs/heads/main/logo.png",
+  "decimals": 9,
+  "attributes": []
+}
